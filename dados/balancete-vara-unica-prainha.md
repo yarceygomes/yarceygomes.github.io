@@ -4,7 +4,7 @@
 
 **Data de corte: 13 de dezembro de 2026**
 
-Elaborado para apresentação em processo seletivo de assessoria, com o objetivo de demonstrar conhecimento prévio da unidade, capacidade de diagnóstico do acervo e proposta concreta de trabalho. Não é documento oficial do TJPA nem substitui os dados internos da Corregedoria, do PJe ou do Painel de Estatísticas do CNJ.
+Elaborado para apresentação em processo seletivo para a vaga de assistente de juiz, com o objetivo de demonstrar conhecimento prévio da unidade, capacidade de diagnóstico do acervo e proposta concreta de trabalho. Não é documento oficial do TJPA nem substitui os dados internos da Corregedoria, do PJe ou do Painel de Estatísticas do CNJ.
 
 Autor: Yarcey João Pimentel Gomes, advogado, OAB/PA 40.438.
 
@@ -52,7 +52,7 @@ Dos 1.932 registros pendentes estimados (1.887 números únicos):
 | Cartas precatórias e de ordem | 30 | 1,6% |
 | **Total** | **1.932** | **100%** |
 
-Ou seja: 72% do estoque é cível lato sensu e 28% é criminal lato sensu (ações penais + investigatório/cautelar + execução penal = 536 processos). Quem assessora essa vara precisa dominar os dois lados — e o Júri.
+Ou seja: 72% do estoque é cível lato sensu e 28% é criminal lato sensu (ações penais + investigatório/cautelar + execução penal = 536 processos). Quem trabalha ao lado do juiz nessa vara precisa dominar os dois lados — e o Júri.
 
 ### Classes com maior estoque pendente
 
@@ -152,7 +152,7 @@ Terra e posse: possessórias e assuntos de esbulho/acessão somam cerca de 85 pe
 - **Execução de título extrajudicial** (103, 59% do histórico ainda pendente) e **monitória** (15, 71%): crédito bancário e título sem bem. Aqui mora a prescrição intercorrente do art. 921, §§ 1º–5º, CPC (suspensão de 1 ano, depois prazo prescricional do título, com intimação prévia do exequente) e a extinção por abandono (art. 485, III, CPC) quando o credor some. 73 execuções (cumprimento + extrajudicial) são de 2020 ou antes.
 - **Execução fiscal:** só 26 pendentes, mas 24 são de 2019 ou antes — há casos de 2007, 2009, 2010, 2011, três de 2012, dois de 2013, quatro de 2014 e cinco de 2015. É o retrato clássico da Resolução CNJ 547/2024, reforçada pela Resolução 689/2026: execução fiscal antiga ou suspensa há mais de 6 anos deve ser intimada à Fazenda para indicar bem penhorável ou causa de suspensão/interrupção, sob pena de exame de prescrição intercorrente (art. 40, Lei 6.830/80; Tema 566/STJ). Já há caso da vara extinto por prescrição intercorrente em novembro de 2026 (ICMS, processo de 2017). Também cabe conferir a extinção de execuções fiscais de baixo valor (inferior a R$ 10 mil no ajuizamento, sem citação ou sem bem, paradas há mais de 1 ano — Res. 547/2024). São 26 processos: dá para fechar o tema em um mutirão com a Procuradoria do Município/Estado.
 
-## 6. Onde estão os gargalos (o que um assessor ataca primeiro)
+## 6. Onde estão os gargalos (o que um assistente de juiz ataca primeiro)
 
 Último movimento dos 1.932 registros pendentes:
 
@@ -166,7 +166,7 @@ Terra e posse: possessórias e assuntos de esbulho/acessão somam cerca de 85 pe
 | Publicação | 104 | Aguardando prazo — controle de vencimento |
 | Mandado | 103 | Diligência externa — oficial de justiça/citação |
 
-Somados, **petição + conclusão + decurso = 849 processos (44% do estoque)** parados em etapa interna, sem depender de parte, perícia ou audiência. É aí que assessoria rende: triagem diária da conclusão, minuta em lote por tese e certidão de decurso com ato ordinatório padronizado.
+Somados, **petição + conclusão + decurso = 849 processos (44% do estoque)** parados em etapa interna, sem depender de parte, perícia ou audiência. É aí que o assistente de juiz rende: triagem diária da conclusão, minuta em lote por tese e certidão de decurso com ato ordinatório padronizado.
 
 **Paralisação:** 567 pendentes sem movimento há mais de 120 dias (juizado 169, comum 115, ação penal 47, termo circunstanciado 41, execução da pena 31); 430 há mais de 180 dias; 204 há mais de 1 ano; 83 há mais de 2 anos. Esse é o número que mais pesa no IE-Jud do TJPA e o mais fácil de derrubar com rotina.
 
@@ -203,7 +203,7 @@ Em ordem de retorno por esforço, sempre como triagem a confirmar nos autos.
 16. **42 ACPs, com saúde/UTI (11) e meio ambiente (18)** — liminar e cumprimento não esperam pauta comum.
 17. **Alimentos, guarda e medidas protetivas** — poucos no dado público, muitos na vida real; prioridade por vulnerabilidade, não por estatística.
 
-## 8. Proposta de trabalho do assessor (30/60/90 dias)
+## 8. Proposta de trabalho do assistente de juiz (30/60/90 dias)
 
 ### Primeiros 30 dias — conhecer e destrancar
 
@@ -229,7 +229,7 @@ Em ordem de retorno por esforço, sempre como triagem a confirmar nos autos.
 
 ## 9. Conclusão
 
-Prainha não precisa de um assessor que apenas minute o que chega. Precisa de quem enxergue a vara como sistema: 1,9 mil pendentes, 44% parados em etapa interna, um lote previdenciário de 2020 esperando fechamento, 24 execuções fiscais antigas prontas para o rito das Resoluções 547/689 do CNJ, 97 termos circunstanciados resolvíveis por transação/ANPP/prescrição, um juizado bancário padronizável e um Júri com processos de mais de uma década. Este balancete, feito só com fontes públicas antes mesmo da posse, é a demonstração do método: diagnosticar com número, priorizar com fundamento jurídico e entregar com rotina.
+Prainha não precisa de um assistente que apenas minute o que chega. Precisa de quem enxergue a vara como sistema: 1,9 mil pendentes, 44% parados em etapa interna, um lote previdenciário de 2020 esperando fechamento, 24 execuções fiscais antigas prontas para o rito das Resoluções 547/689 do CNJ, 97 termos circunstanciados resolvíveis por transação/ANPP/prescrição, um juizado bancário padronizável e um Júri com processos de mais de uma década. Este balancete, feito só com fontes públicas antes mesmo da posse, é a demonstração do método: diagnosticar com número, priorizar com fundamento jurídico e entregar com rotina.
 
 ## Fontes consultadas em 13/12/2026
 
