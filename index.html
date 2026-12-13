@@ -106,6 +106,17 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .num .l{font-size:14px;color:var(--muted);margin-top:10px}
 @media (max-width:760px){.numbers .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.num:nth-child(3){border-left:0}.num:nth-child(n+3){border-top:1px solid var(--line)}}
 
+/* chamada do dossiê de Prainha */
+.dossie{padding-top:56px}
+.dcard{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 32px;align-items:end;padding:30px 34px;border-radius:18px;background:var(--fg);color:#eef1f3;text-decoration:none;box-shadow:0 30px 60px -36px rgba(10,16,22,.55);transition:transform .2s}
+.dcard:hover{transform:translateY(-3px)}
+.dcard .dk{grid-column:1/-1;font:500 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#e8c27a}
+.dcard .dt{font:700 clamp(28px,3.6vw,44px)/1.05 var(--display);letter-spacing:-.02em;color:#fff}
+.dcard .dt .it{color:#e8c27a}
+.dcard .dp{grid-column:1;color:#b9c3cb;font-size:16px;max-width:64ch}
+.dcard .dg{grid-column:2;grid-row:2/4;align-self:center;font:600 15px/1 var(--sans);padding:15px 20px;border-radius:10px;background:#e8c27a;color:var(--fg);white-space:nowrap}
+@media (max-width:760px){.dcard{grid-template-columns:1fr;padding:24px}.dcard .dg{grid-column:1;grid-row:auto;justify-self:start;margin-top:10px}}
+
 /* recomendação */
 .quote{padding-block:72px 0}
 .quote figure{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:start;max-width:980px}
@@ -276,6 +287,7 @@ footer{background:var(--fg);border-top:1px solid #2e3e4c;padding-block:24px;colo
       <a href="#experiencia">Experiência</a>
       <a href="#escrita">Escrita</a>
       <a href="#tecnologia">Tecnologia</a>
+      <a href="prainha.html">Vara de Prainha</a>
       <a class="cta" href="#contato">Contato</a>
     </nav>
   </div>
@@ -319,6 +331,18 @@ footer{background:var(--fg);border-top:1px solid #2e3e4c;padding-block:24px;colo
       <div class="num"><div class="n">Já</div><div class="l">disponível para trabalho presencial em qualquer comarca</div></div>
     </div>
   </div>
+
+  <!-- CANDIDATURA PRAINHA -->
+  <section class="dossie" aria-label="Candidatura à assessoria da Vara Única de Prainha">
+    <div class="wrap">
+      <a class="dcard" href="prainha.html">
+        <span class="dk">Candidatura · Vara Única de Prainha/PA</span>
+        <span class="dt">Antes da posse, <span class="it">o diagnóstico.</span></span>
+        <span class="dp">Estudei o acervo da vara com dados públicos do CNJ: cerca de 1,9 mil pendentes estimados, os gargalos, os ganhos rápidos e um plano de trabalho para os primeiros 90 dias.</span>
+        <span class="dg">Ver o dossiê da vara →</span>
+      </a>
+    </div>
+  </section>
 
   <!-- RECOMENDAÇÃO -->
   <section class="quote" aria-label="Carta de recomendação">
