@@ -1,0 +1,938 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Candidatura à assessoria de juiz da Comarca de Santana do Livramento/RS · Yarcey Gomes</title>
+<meta name="description" content="Dossiê de candidatura de Yarcey Gomes (OAB/PA 40.438) à assessoria de juiz da Comarca de Santana do Livramento/RS: diagnóstico das cinco unidades com fonte pública do CNJ, gargalos, ganhos rápidos, plano de 90 dias e planilha de triagem.">
+<meta name="robots" content="noindex, follow">
+<meta property="og:title" content="Antes da posse, o diagnóstico · Comarca de Santana do Livramento/RS">
+<meta property="og:description" content="Diagnóstico das cinco unidades da comarca com fonte pública do CNJ e plano de trabalho para os primeiros 90 dias.">
+<meta property="og:image" content="https://yarceygomes.github.io/media/retrato.jpg">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Mesmo sistema visual do currículo (index.html): papel claro, Bricolage + Instrument Serif, dourado discreto. */
+:root{
+  --bg:#f6f4ef;--bg-2:#efebe2;--card:#ffffff;--line:#ddd6c8;
+  --fg:#16212b;--muted:#4b5763;--dim:#737d86;
+  --gold:#8a5a12;--gold-l:#e8c27a;--teal:#1d6b5f;--red:#a3412c;--navy:#16212b;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --sans:"Inter","Segoe UI",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  --serif:"Instrument Serif","Iowan Old Style",Georgia,serif;
+  color-scheme:light;
+}
+.it{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before{animation:none!important;transition:none!important}}
+img,svg{max-width:100%}
+a{color:var(--teal);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.02em}
+p{margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.kicker{font:500 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:22px;height:1px;background:var(--gold)}
+.scroll{overflow-x:auto}
+
+/* topo */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.brand{font:700 18px/1 var(--display);color:var(--fg);text-decoration:none;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.brand i{width:30px;height:30px;border-radius:8px;background:var(--fg);color:var(--bg);display:grid;place-items:center;font-style:normal;font-size:14px}
+.nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:none;font:500 14px/1 var(--sans);color:var(--muted);text-decoration:none;padding:9px 12px;border-radius:7px}
+.nav a:hover{color:var(--fg);background:var(--bg-2)}
+.nav a.cta{background:var(--fg);color:var(--bg);font-weight:600}
+@media (max-width:980px){.top .wrap{flex-wrap:wrap;gap:8px;padding-block:10px}.nav{width:calc(100% + 12px);margin-left:-12px}}
+
+/* capa */
+.hero{position:relative;padding-block:64px 88px;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-8%;top:-10%;width:820px;height:820px;background:radial-gradient(closest-side,color-mix(in srgb,var(--gold) 10%,transparent),transparent);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:64px;align-items:center}
+.hero h1{font-size:clamp(44px,6.2vw,84px);font-weight:800;margin-top:22px;line-height:.98}
+.hero h1 .it{font-weight:400;color:var(--gold);font-size:1.04em}
+.hero .copy-col>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .copy-col>*:nth-child(2){animation-delay:.08s}.hero .copy-col>*:nth-child(3){animation-delay:.16s}.hero .copy-col>*:nth-child(4){animation-delay:.24s}.hero .copy-col>*:nth-child(5){animation-delay:.32s}
+@keyframes rise{from{transform:translateY(18px)}to{transform:none}}
+.role{font:600 clamp(18px,2vw,22px)/1.4 var(--display);color:var(--fg);margin-top:22px;letter-spacing:-.01em}
+.lede{font-size:18px;color:var(--muted);max-width:56ch;margin-top:16px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 15px/1 var(--sans);padding:15px 22px;border-radius:10px;text-decoration:none;border:1px solid var(--line);color:var(--fg);background:var(--card);transition:transform .15s;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.badge{font:500 12.5px/1 var(--mono);padding:8px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted);background:var(--card)}
+.badge b{color:var(--fg);font-weight:500}
+
+/* arco com o rio (mesma moldura do retrato no currículo) */
+.portrait{position:relative;margin:0;justify-self:end;width:100%;max-width:470px}
+.portrait .frame{position:relative;aspect-ratio:4/5;border-radius:200px 200px 22px 22px;overflow:hidden;background:var(--bg-2);box-shadow:0 40px 80px -40px rgba(22,33,43,.45)}
+.portrait svg{display:block;width:100%;height:100%}
+.portrait .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(10,16,22,.72));pointer-events:none}
+.portrait::before{content:"";position:absolute;inset:-14px -14px auto auto;width:100%;aspect-ratio:4/5;border:1px solid color-mix(in srgb,var(--gold) 55%,transparent);border-radius:200px 200px 22px 22px;pointer-events:none}
+.portrait .sig{position:absolute;left:24px;bottom:22px;right:24px;display:flex;justify-content:space-between;align-items:end;gap:12px;z-index:2}
+.portrait .sig .nm{font:400 30px/1 var(--serif);font-style:italic;color:#fff}
+.portrait .sig .oab{font:500 11.5px/1 var(--mono);letter-spacing:.12em;color:var(--gold-l);white-space:nowrap}
+.portrait figcaption{font:12px/1.5 var(--mono);color:var(--dim);margin-top:14px;text-align:center}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr}.portrait{justify-self:center;max-width:380px;margin-top:20px}}
+
+/* números */
+.numbers{border-block:1px solid var(--line);background:var(--card)}
+.numbers .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.num{padding:30px 22px;border-left:1px solid var(--line)}
+.num:first-child{border-left:0}
+.num .n{font:700 clamp(30px,3.8vw,46px)/1 var(--display);color:var(--fg);font-variant-numeric:tabular-nums}
+.num .n small{font-size:.55em;font-weight:600}
+.num .l{font-size:14px;color:var(--muted);margin-top:10px}
+@media (max-width:760px){.numbers .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.num:nth-child(3){border-left:0}.num:nth-child(n+3){border-top:1px solid var(--line)}}
+
+/* frase */
+.quote{padding-block:72px 0}
+.quote figure{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:start;max-width:1000px}
+.quote .mark{font:400 120px/.7 var(--serif);color:var(--gold)}
+.quote blockquote{margin:0;font:400 clamp(24px,3vw,36px)/1.25 var(--serif);color:var(--fg);letter-spacing:-.01em}
+.quote figcaption{margin-top:20px;font-size:15px;color:var(--muted)}
+.quote figcaption b{color:var(--fg);font-weight:600}
+@media (max-width:620px){.quote figure{grid-template-columns:1fr;gap:4px}.quote .mark{font-size:80px}}
+
+section.block{padding-block:96px}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:44px}
+.head h2{font-size:clamp(32px,4.6vw,56px);font-weight:700;margin-top:16px}
+.head p{color:var(--muted);font-size:17px;max-width:54ch}
+@media (max-width:820px){.head{grid-template-columns:1fr;gap:16px}}
+.sub-h{font-size:clamp(24px,2.8vw,32px);font-weight:700;margin:64px 0 8px}
+.sub-p{color:var(--muted);font-size:16.5px;max-width:70ch;margin-bottom:24px}
+.note{font-size:13.5px;color:var(--dim);margin-top:14px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.box .k{font:500 11.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.box h3{font-size:21px;font-weight:600;margin-top:10px;letter-spacing:-.01em}
+.box p,.box li{color:var(--muted);font-size:14.5px}
+.box ul{margin:10px 0 0;padding-left:18px}
+
+/* quem sou */
+.me{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media (max-width:960px){.me{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.me{grid-template-columns:1fr}}
+.me .box h3{font-size:19px}
+.me .box p{margin-top:6px}
+
+/* fluxo */
+.fstats{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.fstats div{padding:20px 16px;border-left:1px solid var(--line)}
+.fstats div:first-child{border-left:0}
+.fstats .n{font:700 28px/1 var(--display);color:var(--fg);font-variant-numeric:tabular-nums}
+.fstats .n.g{color:var(--gold)}
+.fstats .l{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.4}
+@media (max-width:1000px){.fstats{grid-template-columns:repeat(4,minmax(0,1fr))}.fstats div:nth-child(5){border-left:0}.fstats div:nth-child(n+5){border-top:1px solid var(--line)}}
+@media (max-width:560px){.fstats{grid-template-columns:repeat(2,minmax(0,1fr))}.fstats div{border-left:0!important;border-top:1px solid var(--line)}.fstats div:nth-child(even){border-left:1px solid var(--line)!important}.fstats div:nth-child(-n+2){border-top:0}}
+
+/* gráficos */
+.charts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
+@media (max-width:900px){.charts{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+.panel h3{font-size:22px;font-weight:700}
+.panel .sub{color:var(--muted);font-size:15px;margin-top:6px}
+@media (max-width:620px){.panel{padding:20px}}
+.hb{display:grid;gap:10px;margin-top:22px}
+.hb .r{display:grid;grid-template-columns:minmax(0,12.5em) minmax(0,1fr);gap:12px;align-items:center;font-size:14.5px}
+.hb .t{display:flex;align-items:center;gap:10px}
+.hb .t i{height:20px;background:var(--fg);border-radius:4px;flex:none}
+.hb .r:first-child .t i{background:var(--gold)}
+.hb .t b{font:600 14.5px/1 var(--sans);white-space:nowrap;font-variant-numeric:tabular-nums}
+.hb .t small{font:500 12px/1 var(--mono);color:var(--dim)}
+@media (max-width:520px){.hb .r{grid-template-columns:1fr;gap:4px}}
+.vb{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;align-items:end;height:230px;margin-top:26px;border-bottom:1px solid var(--line)}
+.vb div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.vb b{font:600 12px/1 var(--sans);margin-bottom:5px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.vb i{width:100%;max-width:36px;background:var(--fg);border-radius:4px 4px 0 0}
+.vb .hi i{background:var(--gold)}
+.vb .pt i{background:repeating-linear-gradient(135deg,var(--fg) 0 4px,transparent 4px 8px);border:1px solid var(--fg);border-bottom:0}
+.vl{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;font:500 11.5px/1 var(--mono);color:var(--dim);text-align:center;margin-top:8px}
+@media (max-width:420px){.vb b{font-size:10px}.vl{font-size:10px}}
+
+/* tabelas */
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:500 11px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim);background:var(--bg)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+.hot{color:var(--red);font-weight:600}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;margin-top:16px}
+@media (max-width:900px){.two{grid-template-columns:1fr}}
+
+/* gargalos (cartões do currículo) */
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:10px;transition:border-color .2s,transform .2s}
+.skill:hover{border-color:color-mix(in srgb,var(--gold) 55%,var(--line));transform:translateY(-3px)}
+.skill .big{font:700 44px/1 var(--display);color:var(--fg);font-variant-numeric:tabular-nums}
+.skill h3{font-size:20px;font-weight:600;letter-spacing:-.01em}
+.skill p{color:var(--muted);font-size:15px}
+.skill .proof{margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);font:12.5px/1.5 var(--mono);color:var(--gold)}
+.skill.dark{background:var(--fg);border-color:var(--fg)}
+.skill.dark .big{color:var(--gold-l)}.skill.dark h3{color:#fff}.skill.dark p{color:#b9c3cb}.skill.dark .proof{color:var(--gold-l);border-color:#3a4b5a}
+@media (max-width:960px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.skills{grid-template-columns:1fr}}
+.steps-bar{display:grid;gap:10px;margin-top:18px}
+.steps-bar div{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:12px;align-items:center;font-size:14.5px}
+.steps-bar span:last-child{display:flex;align-items:center;gap:10px}
+.steps-bar i{display:block;height:18px;border-radius:4px;background:var(--gold)}
+.steps-bar b{font-variant-numeric:tabular-nums}
+
+/* achados (cartões de projeto) */
+.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.proj .k{font:500 11.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.proj .big{font:700 38px/1 var(--display);color:var(--gold);font-variant-numeric:tabular-nums}
+.proj h3{font-size:20px;font-weight:600;letter-spacing:-.01em}
+.proj p{color:var(--muted);font-size:14.5px}
+@media (max-width:960px){.projects{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.projects{grid-template-columns:1fr}}
+
+/* ganho rápido */
+.writing{background:var(--bg-2);border-block:1px solid var(--line)}
+.warn{display:block;padding:16px 18px;border-radius:12px;background:color-mix(in srgb,var(--gold) 10%,transparent);border:1px solid color-mix(in srgb,var(--gold) 35%,transparent);font-size:15px;margin-bottom:20px}
+.warn b{color:var(--gold);margin-right:6px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:980px){.cols{grid-template-columns:1fr}}
+.minuta{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+.minuta .k{font:500 11.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.minuta h3{font-size:24px;font-weight:700;margin-top:10px}
+.minuta .sub{color:var(--muted);margin-top:6px;font-size:15px}
+.steps{display:grid;gap:16px;margin-top:22px;counter-reset:p}
+.steps div{display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;align-items:start}
+.steps div::before{counter-increment:p;content:counter(p);width:26px;height:26px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;font:500 12px/1 var(--mono)}
+.steps b{display:block;font-weight:600}
+.steps span{display:block;color:var(--muted);font-size:14.5px}
+.steps em{display:block;font:normal 12px/1.5 var(--mono);color:var(--teal);margin-top:4px}
+
+/* plano (linha do tempo do currículo) */
+.career{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px}
+.tl{position:relative;padding-left:28px;display:grid;gap:34px;align-content:start}
+.tl::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:1px;background:var(--line)}
+.tl article{position:relative}
+.tl article::before{content:"";position:absolute;left:-28px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:2px solid var(--gold)}
+.tl .w{font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.tl h3{font-size:25px;font-weight:600;letter-spacing:-.01em;margin-top:8px}
+.tl ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:15.5px}
+.tl li{margin-bottom:6px}
+.side{display:grid;gap:16px;align-content:start}
+.box.goal{background:var(--fg);border-color:var(--fg)}
+.box.goal .k{color:var(--gold-l)}.box.goal h3{color:#fff;font-size:24px}.box.goal p{color:#b9c3cb;font-size:15.5px;margin-top:10px}
+.areas{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.areas span{font-size:13px;padding:6px 10px;border-radius:99px;border:1px solid var(--line);color:var(--fg)}
+@media (max-width:900px){.career{grid-template-columns:1fr}}
+
+/* planilha */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.ctrl{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(5,minmax(0,1fr));gap:10px;padding:20px;border-bottom:1px solid var(--line);background:var(--bg)}
+@media (max-width:1100px){.ctrl{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:620px){.ctrl{grid-template-columns:1fr 1fr}.ctrl .q{grid-column:1/-1}}
+.ctrl label{display:flex;flex-direction:column;gap:6px;font:500 11px/1.2 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.ctrl input,.ctrl select{font:16px var(--sans);letter-spacing:0;text-transform:none;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:9px;min-height:44px;padding:8px 10px;width:100%}
+.ctrl input:focus,.ctrl select:focus{border-color:var(--gold);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 18%,transparent)}
+.sbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--line)}
+.count{font-size:15px;color:var(--muted)}
+.count b{font:700 22px/1 var(--display);color:var(--fg)}
+.sbar .btn{padding:11px 16px;font-size:14px}
+#tb td{font-size:14px}
+#tb td.num{font:500 13px/1.4 var(--mono);white-space:nowrap;color:var(--fg)}
+#tb td.d{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+#tb small{display:block;color:var(--dim);font-size:12.5px;margin-top:2px}
+@media (min-width:621px){#tb td:last-child{min-width:15em}#tb td:nth-child(2){min-width:12em}}
+.chip{display:inline-block;font:500 11.5px/1.35 var(--sans);padding:3px 8px;border-radius:6px;background:var(--bg);border:1px solid var(--line);color:var(--muted);margin:0 4px 4px 0}
+.chip.h{background:color-mix(in srgb,var(--gold) 11%,transparent);border-color:color-mix(in srgb,var(--gold) 35%,transparent);color:var(--gold)}
+.pg{display:flex;gap:10px;align-items:center;justify-content:center;padding:16px;border-top:1px solid var(--line);flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.pg button{min-height:44px;min-width:44px;padding:8px 16px;font:600 14px var(--sans);border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+.pg button:hover:not(:disabled){border-color:var(--gold)}
+.pg button:disabled{opacity:.4;cursor:default}
+@media (max-width:620px){
+  .stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--line)}
+  .stack td{display:flow-root;border:0;padding:3px 16px;padding-inline-start:calc(7.5em + 16px);text-align:start!important}
+  .stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;font:500 10.5px/1.8 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+  .stack td:empty{display:none}
+}
+
+/* método */
+.princ{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.princ div{padding:18px 0 0;border-top:2px solid var(--gold)}
+.princ h3{font-size:18px;font-weight:600;letter-spacing:-.01em}
+.princ p{color:var(--muted);font-size:14.5px;margin-top:8px}
+@media (max-width:900px){.princ{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.princ{grid-template-columns:1fr}}
+.src{margin:16px 0 0;padding-left:18px;color:var(--muted);font-size:15px}
+.src li{margin-bottom:8px}
+
+/* contato */
+.contact{padding-block:100px;background:var(--fg);color:#eef1f3}
+.contact .kicker{color:var(--gold-l)}.contact .kicker::before{background:var(--gold-l)}
+.contact h2{font-size:clamp(36px,5.4vw,68px);font-weight:800;max-width:18ch;margin-top:18px}
+.contact h2 .it{color:var(--gold-l)}
+.contact .lede{margin-top:20px;color:#b9c3cb;max-width:62ch}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px}
+.cc{background:#1f2c38;border:1px solid #2e3e4c;border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.cc .k{font:500 11.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#93a1ad}
+.cc .v{font:600 18px/1.3 var(--display);color:#fff;word-break:break-word;user-select:all;text-decoration:none}
+.copy,.cc .dl{align-self:flex-start;background:transparent;border:1px solid #3a4b5a;color:#eef1f3;font:500 13px/1 var(--sans);padding:10px 13px;border-radius:8px;cursor:pointer;text-decoration:none;margin-top:auto}
+.copy:hover,.cc .dl:hover{border-color:var(--gold-l)}
+.cc .dl.go{background:var(--gold-l);border-color:var(--gold-l);color:var(--fg);font-weight:600}
+@media (max-width:960px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.cards{grid-template-columns:1fr}}
+footer{background:var(--fg);border-top:1px solid #2e3e4c;padding-block:24px;color:#93a1ad;font-size:13px}
+footer a{color:inherit}
+
+.printonly{display:none}
+@media print{
+  @page{margin:14mm}
+  body{background:#fff;font-size:10.5pt}
+  .top,.btns,.sheet,.portrait,.noprint,.copy,.cc .dl{display:none!important}
+  .printonly{display:block}
+  .hero{padding-block:0 16pt}.hero::before{display:none}.hero .wrap{display:block}
+  .hero .copy-col>*{animation:none}
+  section.block,.contact{padding-block:20pt}
+  .quote{padding-block:16pt 0}
+  .writing{background:#fff}
+  .contact,footer{background:#fff;color:#000}
+  .contact h2,.contact .lede,.cc .v,.cc .k,footer{color:#000!important}
+  .cc{background:#fff;border-color:#ccc}
+  .skill.dark,.box.goal{background:#fff;border-color:#999}
+  .skill.dark .big,.skill.dark h3,.skill.dark p,.box.goal h3,.box.goal p,.box.goal .k{color:#000!important}
+  .panel,.skill,.proj,.minuta,.box,.fstats,.tl article{break-inside:avoid}
+  h2,h3{break-after:avoid}
+  .skill:hover{transform:none}
+}
+
+/* acréscimos dos dossiês do RS */
+.rec{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:start;background:var(--fg);color:#eef1f3;border-radius:16px;padding:30px;margin-top:16px}
+.rec .mark{font:400 96px/.7 var(--serif);color:var(--gold-l)}
+.rec blockquote{margin:0;font:400 clamp(21px,2.4vw,28px)/1.3 var(--serif);color:#fff}
+.rec p{color:#b9c3cb;font-size:14.5px;margin-top:12px}
+.rec p b{color:var(--gold-l);font-weight:600}
+@media (max-width:620px){.rec{grid-template-columns:1fr;gap:0;padding:24px}.rec .mark{font-size:70px}}
+.avail{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px;padding:16px 20px;border:1px solid color-mix(in srgb,var(--teal) 40%,var(--line));background:color-mix(in srgb,var(--teal) 7%,var(--card));border-radius:12px;font-size:15px}
+.avail b{color:var(--teal)}
+.limit{margin-top:16px;background:var(--card);border:1px dashed color-mix(in srgb,var(--gold) 55%,var(--line));border-radius:14px;padding:22px 24px}
+.limit .k{font:500 11.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.limit p{color:var(--muted);font-size:15px;margin-top:8px}
+.princ.p3{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:32px}
+@media (max-width:900px){.princ.p3{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.princ.p3{grid-template-columns:1fr}}
+.gb{display:grid;gap:14px;align-items:end;height:250px;margin-top:26px;border-bottom:1px solid var(--line)}
+.gb>div{display:flex;gap:6px;justify-content:center;align-items:flex-end;height:100%}
+.gb span{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;flex:1;max-width:46px}
+.gb b{font:600 11.5px/1 var(--sans);margin-bottom:5px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.gb i{width:100%;border-radius:4px 4px 0 0;background:var(--fg)}
+.gb .a i{background:var(--gold)}
+.gb .pt i{opacity:.55}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);margin-top:14px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:14px;height:14px;border-radius:3px;background:var(--fg)}
+.legend i.a{background:var(--gold)}
+/* seletor e abas de unidade */
+.units{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.units .lb{font:500 11.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim);width:100%}
+.units a,.tabs button{font:600 14px/1 var(--sans);padding:12px 15px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--fg);text-decoration:none;cursor:pointer;min-height:44px}
+.units a:hover,.tabs button:hover{border-color:var(--gold)}
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none}
+.tabs button[aria-selected="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.upanel{margin-top:18px}
+.upanel[hidden]{display:none}
+.ukpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.ukpi div{padding:18px 16px;border-left:1px solid var(--line)}
+.ukpi div:first-child{border-left:0}
+.ukpi .n{font:700 28px/1 var(--display);font-variant-numeric:tabular-nums}
+.ukpi .n.g{color:var(--gold)}
+.ukpi .l{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.4}
+@media (max-width:700px){.ukpi{grid-template-columns:1fr 1fr}.ukpi div:nth-child(3){border-left:0}.ukpi div:nth-child(n+3){border-top:1px solid var(--line)}}
+.g1{background:var(--fg);color:#eef1f3;border-radius:14px;padding:22px 24px}
+.g1 .k{font:500 11.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-l)}
+.g1 h3{color:#fff;font-size:21px;font-weight:600;margin-top:10px;letter-spacing:-.01em}
+.g1 p{color:#b9c3cb;font-size:15px;margin-top:8px}
+.ulist{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:15px}
+.ulist li{margin-bottom:6px}
+.ulist em{font:normal 12px/1.5 var(--mono);color:var(--teal);display:block}
+.ulink{margin-top:14px}
+@media print{.tabs,.units{display:none!important}.upanel[hidden]{display:block!important}.upanel{break-before:page}.rec{background:#fff;color:#000;border:1px solid #999}.rec blockquote,.rec p,.g1 h3,.g1 p{color:#000!important}.g1{background:#fff;border:1px solid #999}}
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){.js .rv{opacity:1;transform:none}}
+@media print{.js .rv{opacity:1!important;transform:none!important}}
+.ctrl.c7{grid-template-columns:minmax(0,1.4fr) repeat(6,minmax(0,1fr))}
+@media (max-width:1100px){.ctrl.c7{grid-template-columns:repeat(4,minmax(0,1fr))}.ctrl.c7 .q{grid-column:span 2}}
+@media (max-width:620px){.ctrl.c7{grid-template-columns:1fr 1fr}.ctrl.c7 .q{grid-column:1/-1}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i>YG</i>Yarcey Gomes</a>
+    <nav class="nav" aria-label="Seções do dossiê">
+      <a href="#quem">Quem sou</a>
+      <a href="#diagnostico">Diagnóstico</a>
+      <a href="#unidades">Unidades</a>
+      <a href="#ganho">Ganho rápido</a>
+      <a href="#plano">Plano 30/60/90</a>
+      <a href="#planilha">Planilha</a>
+      <a href="#metodo">Método</a>
+      <a class="cta" href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="wrap">
+      <div class="copy-col">
+        <div class="kicker">Assessoria de juiz · Comarca de Santana do Livramento/RS</div>
+        <h1>Antes da posse, <span class="it">o diagnóstico.</span></h1>
+        <p class="role">Sou Yarcey Gomes, advogado (OAB/PA 40.438) e candidato à assessoria de juiz da Comarca de Santana do Livramento. Estudei a comarca inteira e sei por onde começar em qualquer das unidades.</p>
+        <p class="lede">O anúncio não indica a vara. Por isso este dossiê não presume uma: analisa as cinco unidades, com números e plano próprios para cada gabinete. Levantamento de 14/12/2026, só com fonte pública do CNJ.</p>
+        <div class="btns">
+          <a class="btn primary" href="#diagnostico">Ver o diagnóstico</a>
+          <a class="btn" href="dados/triagem-santana-do-livramento.csv" download>Baixar a planilha de triagem</a>
+        </div>
+        <div class="units" aria-label="Atalhos por unidade">
+          <span class="lb">Veja a sua unidade</span>
+          <a href="#unidades" data-u="u1">1ª Cível</a>
+          <a href="#unidades" data-u="u2">2ª Cível</a>
+          <a href="#unidades" data-u="u3">3ª Cível (Família)</a>
+          <a href="#unidades" data-u="uc">Criminal</a>
+          <a href="#unidades" data-u="uj">Juizado Cível</a>
+        </div>
+      </div>
+
+      <figure class="portrait">
+        <div class="frame">
+          <svg viewBox="0 0 480 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustração do pampa da fronteira ao entardecer: coxilhas suaves, uma árvore solitária e uma cerca de arame atravessando o campo">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24344a"/><stop offset=".5" stop-color="#a5784a"/><stop offset="1" stop-color="#ecca8c"/></linearGradient>
+              <linearGradient id="cmp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b7548"/><stop offset="1" stop-color="#1f2c38"/></linearGradient>
+            </defs>
+            <rect width="480" height="600" fill="url(#sky)"/>
+            <circle cx="330" cy="318" r="38" fill="#f6dfae"/>
+            <path d="M0 338 C70 322 130 330 200 324 C280 316 340 330 410 322 C440 319 462 322 480 320 L480 360 L0 360Z" fill="#5e5d3c"/>
+            <path d="M0 356 C100 340 170 362 260 350 C340 340 410 356 480 348 L480 600 L0 600Z" fill="url(#cmp)"/>
+            <path d="M0 420 C120 404 240 428 360 412 C420 404 456 412 480 410" stroke="#ecca8c" stroke-width="1.3" fill="none" opacity=".3"/>
+            <path d="M0 470 C130 452 250 478 370 462 C430 454 460 462 480 460" stroke="#ecca8c" stroke-width="1.3" fill="none" opacity=".22"/>
+            <g fill="#16212b">
+              <rect x="117" y="262" width="7" height="94" rx="2"/>
+              <path d="M120 300 Q100 288 92 270 M121 292 Q140 280 150 262" stroke="#16212b" stroke-width="4" fill="none"/>
+              <ellipse cx="120" cy="246" rx="62" ry="34"/><ellipse cx="80" cy="262" rx="30" ry="18"/><ellipse cx="160" cy="258" rx="34" ry="20"/><ellipse cx="120" cy="222" rx="40" ry="22"/>
+            </g>
+            <g stroke="#16212b" stroke-width="3" stroke-linecap="round">
+              <path d="M220 384 v-30 M270 380 v-28 M320 377 v-26 M370 374 v-24 M420 372 v-22 M470 370 v-20"/>
+            </g>
+            <path d="M220 364 L470 356 M220 374 L470 364" stroke="#16212b" stroke-width="1.2" opacity=".8"/>
+          </svg>
+          <div class="sig"><span class="nm">Santana do Livramento</span><span class="oab">PAMPA</span></div>
+        </div>
+        <figcaption>Ilustração própria, feita para este dossiê</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="numbers">
+    <div class="wrap">
+      <div class="num"><div class="n" data-to="27" data-pre="≈ " data-suf=" mil">≈ 27 mil</div><div class="l">processos pendentes, estimados a partir de fontes públicas</div></div>
+      <div class="num"><div class="n" data-to="10551">10.551</div><div class="l">execuções fiscais pendentes nas duas varas cíveis gerais</div></div>
+      <div class="num"><div class="n" data-to="35" data-suf="%">35%</div><div class="l">do estoque parado em etapa interna: petição, conclusão ou decurso</div></div>
+      <div class="num"><div class="n" data-to="5">5</div><div class="l">unidades analisadas, porque o anúncio não especifica a vara</div></div>
+    </div>
+  </div>
+
+  <section class="quote" aria-label="Leitura em uma frase">
+    <div class="wrap">
+      <figure>
+        <span class="mark" aria-hidden="true">“</span>
+        <div>
+          <blockquote>Em cada unidade o gargalo é outro. Em todas, a fila interna é a mesma: petição, conclusão e decurso de prazo.</blockquote>
+          <figcaption><b>Leitura do balancete</b>: a comarca recebe cerca de 5,8 a 6,3 mil processos novos por ano e carrega cerca de 27 mil pendentes estimados, mais de quatro anos de distribuição; 39% do estoque é execução fiscal nas varas cíveis.</figcaption>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- QUEM SOU -->
+  <section class="block" id="quem">
+    <div class="wrap">
+      <div class="head">
+        <div><div class="kicker">Quem sou</div><h2>Gabinete cível e criminal, <span class="it">com método.</span></h2></div>
+        <p>Advogado, OAB/PA 40.438. Estagiei na assessoria de uma vara criminal e de uma vara cível: a experiência dupla serve a qualquer das unidades da comarca.</p>
+      </div>
+      <div class="me rv">
+        <div class="box" style="border-color:color-mix(in srgb,var(--gold) 55%,var(--line))"><div class="k">Gabinete criminal</div><h3>1ª Vara Criminal de Santarém/PA</h3><p>Estágio na assessoria, jan. a dez. 2024: minutas de despachos, decisões e sentenças, inclusive durante as audiências, sob orientação e revisão do juiz titular.</p></div>
+        <div class="box" style="border-color:color-mix(in srgb,var(--gold) 55%,var(--line))"><div class="k">Gabinete cível</div><h3>1ª Vara Cível e Empresarial de Santarém/PA</h3><p>Estágio na assessoria: minutas cíveis, administração e controle do acervo.</p></div>
+        <div class="box"><div class="k">Advocacia e sistemas</div><h3>TJPA e TRT da 8ª Região</h3><p>Rotina no PJe e adaptação a novos sistemas, como o eproc. Tecnologia, inclusive IA, só com sigilo e revisão humana, conforme a Resolução CNJ 615/2025.</p></div>
+        <div class="box"><div class="k">Formação</div><h3>Direito pela UNAMA</h3><p>Bacharelado na Universidade da Amazônia, 2020 a 2025. Aprovado na OAB no 8º semestre da graduação.</p></div>
+      </div>
+      <figure class="rec rv">
+        <span class="mark" aria-hidden="true">“</span>
+        <div>
+          <blockquote>Cumpriu suas tarefas com excelência técnica. [...] Recomendo [...] em especial para cargos de assessor jurídico.</blockquote>
+          <p><b>Alexandre Rizzi</b>, Juiz de Direito titular da 1ª Vara Criminal de Santarém/PA, carta de recomendação de 18/02/2025.</p>
+        </div>
+      </figure>
+      <p class="avail rv"><b>Disponibilidade imediata.</b><span>Mudança para Santana do Livramento/RS e trabalho presencial, desde a convocação.</span></p>
+      <p class="note noprint"><a href="index.html">Ver o currículo completo →</a></p>
+    </div>
+  </section>
+
+  <!-- DIAGNÓSTICO -->
+  <section class="block writing" id="diagnostico">
+    <div class="wrap">
+      <div class="head">
+        <div><div class="kicker">O diagnóstico da comarca</div><h2>Uma comarca completa, <span class="it">cinco estoques diferentes.</span></h2></div>
+        <p>Três varas cíveis (a 3ª de Família, Sucessões e Infância e Juventude), uma vara criminal que absorve o juizado criminal e o Juizado Especial Cível, por onde tramita na prática a matéria de Fazenda Pública. As duas cíveis gerais concentram quase 80% dos pendentes.</p>
+      </div>
+
+      <div class="fstats rv">
+        <div><div class="n">≈74,9 mil</div><div class="l">registros históricos da comarca no DataJud</div></div>
+        <div><div class="n g">27.010</div><div class="l">pendentes únicos estimados (27.212 registros)</div></div>
+        <div><div class="n">10.551</div><div class="l">execuções fiscais nas varas cíveis (39%)</div></div>
+        <div><div class="n">9.390</div><div class="l">parados em petição, conclusão ou decurso (35%)</div></div>
+        <div><div class="n">8.633</div><div class="l">parados há mais de 120 dias (5.372 até 07/10)</div></div>
+        <div><div class="n">2.926</div><div class="l">parados há mais de 1 ano (2.146 até 07/10)</div></div>
+        <div><div class="n">5,8–6,3 mil</div><div class="l">processos novos por ano na comarca</div></div>
+      </div>
+      <p class="warn" style="margin-top:16px"><b>Ressalva de defasagem.</b><span>A base pública estava sincronizada até o início de outubro/2026. Os dias de paralisação contados até 14/12/2026 são teto; medidos até 07/10/2026, os parados há mais de 120 dias caem para 5.372 e os de mais de 1 ano, para 2.146.</span></p>
+
+      <div class="charts">
+        <div class="panel rv">
+          <h3>Pendentes por unidade</h3>
+          <p class="sub">1ª e 2ª Cível somam 78,7% do estoque, metade dele execução fiscal do Município.</p>
+          <div class="hb" id="unidadesH"></div>
+          <p class="note">Contagem de números únicos dentro de cada unidade; a soma (27.116) supera o total deduplicado da comarca (27.010) porque alguns números aparecem em duas unidades. O JEFP nominal tem só 4 pendentes: a matéria de Fazenda tramita no JEC.</p>
+        </div>
+        <div class="panel rv">
+          <h3>Fluxo da comarca, 2023 a 2026</h3>
+          <p class="sub">Ajuizados por data de ajuizamento; arquivados por aproximação na base pública.</p>
+          <div class="gb" id="fluxo" style="grid-template-columns:repeat(4,minmax(0,1fr))" role="img" aria-label="Ajuizados e arquivados por ano: 2023, 5.739 e 6.249; 2024, 5.817 e 13.989; 2025, 6.312 e 9.164; 2026 parcial, 5.030 e 8.153"></div>
+          <div class="vl" style="grid-template-columns:repeat(4,minmax(0,1fr))" aria-hidden="true"><span>2023</span><span>2024</span><span>2025</span><span>2026*</span></div>
+          <div class="legend"><span><i></i>Ajuizados</span><span><i class="a"></i>Arquivados (proxy)</span></div>
+          <p class="note">* 2026 parcial, até a sincronização de outubro. Os 13.989 arquivamentos de 2024, mais que o dobro da distribuição, não são produtividade: o padrão se repete em todas as unidades no mesmo ano e é compatível com baixa ou migração em lote entre sistemas.</p>
+        </div>
+      </div>
+
+      <div class="panel rv" style="margin-top:16px">
+        <h3>As unidades lado a lado</h3>
+        <p class="sub">Paralisação contada até 14/12/2026 sobre a base sincronizada em outubro; 2ª Cível e Criminal são as que mais pesam em proporção.</p>
+        <div class="scroll" style="margin-top:16px">
+          <table>
+            <thead><tr><th>Unidade</th><th class="n">Histórico</th><th class="n">Pendentes</th><th class="n">% comarca</th><th class="n">Parados +120 d</th><th class="n">Parados +365 d</th></tr></thead>
+            <tbody id="ucomp"></tbody>
+          </table>
+        </div>
+        <p class="note">Histórico: soma das variantes de nome de cada unidade. Com variantes menores (direção do foro e afins), a comarca chega a cerca de 74,9 mil registros.</p>
+      </div>
+
+      <h3 class="sub-h">A fila interna é o gargalo comum</h3>
+      <p class="sub-p">Último movimento dos pendentes, somadas as unidades. Petição, conclusão e decurso de prazo somam 9.390 processos, 35% do estoque, parados em etapa que não depende de parte, perícia ou audiência.</p>
+      <div class="skills">
+        <article class="skill dark rv"><div class="big">8.633</div><h3>Parados há mais de 120 dias</h3><p>Teto, contado até 14/12/2026; medidos até 07/10/2026, são 5.372. A 2ª Cível sozinha responde por 3.971.</p><div class="proof">→ 2ª Cível 3.971 · 1ª Cível 2.484 · Criminal 1.143 · JEC 806 · 3ª Cível 225</div></article>
+        <article class="skill rv"><div class="big">5.807</div><h3>Petição como último movimento</h3><p>Fila de gabinete: aguardam análise. Triagem por tese e por idade rende em qualquer unidade.</p><div class="proof">→ 1ª Cível 2.438 · 2ª Cível 2.319 · JEC 451 · Criminal 342</div></article>
+        <article class="skill rv"><div class="big">1.799</div><h3>Decurso de prazo</h3><p>Certidão e ato ordinatório padronizado resolvem a maioria.</p><div class="proof">→ 2ª Cível 752 · 1ª Cível 605 · JEC 204</div></article>
+        <article class="skill rv"><div class="big">1.784</div><h3>Conclusos</h3><p>Prontos para minuta de decisão ou sentença, começando pelos repetitivos.</p><div class="proof">→ 1ª Cível 958 · Criminal 265 · 3ª Cível 254 · JEC 198</div></article>
+        <article class="skill rv"><div class="big">629</div><h3>Distribuição cancelada sem baixa</h3><p>Nas duas cíveis: processo que já morreu e segue contado como pendente. Conferir e baixar.</p><div class="proof">→ 419 deles na 2ª Cível</div></article>
+        <article class="skill rv"><h3>Quanto tempo estão parados</h3><div class="steps-bar" id="steps"></div><div class="proof">→ Até 14/12/2026; até 07/10: 5.372 e 2.146</div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- UNIDADES -->
+  <section class="block" id="unidades">
+    <div class="wrap">
+      <div class="head">
+        <div><div class="kicker">Unidade por unidade</div><h2>Os números <span class="it">do seu gabinete.</span></h2></div>
+        <p>Escolha a unidade. Cada aba traz os números-chave, as classes e os assuntos dominantes, o gargalo nº 1 e o ganho rápido específico daquele gabinete.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Unidades da comarca">
+        <button role="tab" id="t-u1" aria-controls="u1" aria-selected="true">1ª Vara Cível</button>
+        <button role="tab" id="t-u2" aria-controls="u2" aria-selected="false" tabindex="-1">2ª Vara Cível</button>
+        <button role="tab" id="t-u3" aria-controls="u3" aria-selected="false" tabindex="-1">3ª Vara Cível (Família)</button>
+        <button role="tab" id="t-uc" aria-controls="uc" aria-selected="false" tabindex="-1">Vara Criminal</button>
+        <button role="tab" id="t-uj" aria-controls="uj" aria-selected="false" tabindex="-1">Juizado Especial Cível</button>
+      </div>
+
+      <div class="upanel" id="u1" role="tabpanel" aria-labelledby="t-u1">
+        <div class="ukpi"><div><div class="n g">10.977</div><div class="l">pendentes únicos, 40,5% da comarca</div></div><div><div class="n">5.534</div><div class="l">execuções fiscais (3.520 até 2019)</div></div><div><div class="n">4.001</div><div class="l">em petição, conclusão ou decurso (36%)</div></div><div><div class="n">2.484</div><div class="l">parados há mais de 120 dias (1.105 até 07/10)</div></div></div>
+        <div class="two">
+          <div class="panel"><h3>Classes dominantes</h3><div class="scroll" style="margin-top:14px"><table><thead><tr><th>Classe</th><th class="n">Pendentes</th><th class="n">Até 2019</th><th class="n">2025–26</th></tr></thead><tbody data-t="u1"></tbody></table></div>
+            <p class="note">Assuntos: IPTU 2.886, dívida ativa não-tributária 1.568, ISS 632, contratos bancários 541, multas 531, cédula de crédito bancário 513, cláusulas abusivas 425, dano moral 394, alienação fiduciária 368.</p></div>
+          <div class="side">
+            <div class="g1"><div class="k">Gargalo nº 1</div><h3>Execução fiscal antiga e fila interna</h3><p>Metade do estoque é execução fiscal do Município (IPTU, ISS, multas): 3.520 até 2019, 1.664 até 2015. Ao lado, 2.438 petições e 958 conclusos esperando o gabinete. Último movimento: petição 2.438, documento 2.419, conclusão 958, decurso 605, remessa 562.</p></div>
+            <div class="box"><div class="k">Ganho rápido da 1ª Cível</div><ul class="ulist">
+              <li><b>958 conclusos</b>: minuta em lote, começando por revisional bancário e consumo.<em>Art. 489, § 1º, CPC</em></li>
+              <li><b>3.520 execuções fiscais até 2019</b>: intimação da Fazenda e prescrição intercorrente no rito do CNJ.<em>Art. 40, LEF · Tema 566/STJ · Res. CNJ 547/2024 e 689/2026</em></li>
+              <li><b>605 decursos</b>: certidão e ato ordinatório; 323 buscas e apreensões, 239 delas de 2025 e 2026, com relógio próprio.</li></ul>
+              <p class="ulink"><a href="#planilha" data-fu="1ª Vara Cível">Ver os pendentes da 1ª Cível na planilha →</a></p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="upanel" id="u2" role="tabpanel" aria-labelledby="t-u2" hidden>
+        <div class="ukpi"><div><div class="n g">10.354</div><div class="l">pendentes únicos, 38,2% da comarca</div></div><div><div class="n">5.017</div><div class="l">execuções fiscais (2.936 até 2019)</div></div><div><div class="n">3.971</div><div class="l">parados há mais de 120 dias, a maior da comarca (2.808 até 07/10)</div></div><div><div class="n">1.552</div><div class="l">parados há mais de 1 ano (1.121 até 07/10)</div></div></div>
+        <div class="two">
+          <div class="panel"><h3>Classes dominantes</h3><div class="scroll" style="margin-top:14px"><table><thead><tr><th>Classe</th><th class="n">Pendentes</th><th class="n">Até 2019</th><th class="n">2025–26</th></tr></thead><tbody data-t="u2"></tbody></table></div>
+            <p class="note">Assuntos: IPTU 2.470, dívida ativa não-tributária 1.555, dívida ativa 587, multas 559, ISS 515, cédula de crédito bancário 461, contratos bancários 459, cláusulas abusivas 384.</p></div>
+          <div class="side">
+            <div class="g1"><div class="k">Gargalo nº 1</div><h3>Estoque fiscal suspenso e arquivado provisoriamente</h3><p>Perfil gêmeo da 1ª Vara, com a maior paralisação da comarca. São 402 pendentes com arquivamento provisório como último movimento e 589 com suspensão ou sobrestamento. Conclusão é só 109: a fila está antes, na análise de petição (2.319) e no impulso.</p></div>
+            <div class="box"><div class="k">Ganho rápido da 2ª Cível</div><ul class="ulist">
+              <li><b>402 provisórios e 589 suspensos</b>: auditoria por data de suspensão; o que já prescreveu intercorrentemente, com contraditório da Fazenda.<em>Art. 40, §§ 4º e 5º, LEF · Tema 566/STJ</em></li>
+              <li><b>419 cancelamentos de distribuição</b> sem baixa: conferir e baixar.</li>
+              <li><b>752 decursos e 2.319 petições</b>: certidão, ato ordinatório e triagem por tese.</li></ul>
+              <p class="ulink"><a href="#planilha" data-fu="2ª Vara Cível">Ver os pendentes da 2ª Cível na planilha →</a></p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="upanel" id="u3" role="tabpanel" aria-labelledby="t-u3" hidden>
+        <p class="warn"><b>Subcontagem por sigilo.</b><span>Família e infância sigilosas não entram na base pública. Os 1.238 pendentes são piso: o estoque real da 3ª Vara é maior e de outra natureza.</span></p>
+        <div class="ukpi"><div><div class="n g">1.238</div><div class="l">pendentes públicos, 4,6% da comarca</div></div><div><div class="n">902</div><div class="l">em sucessões: inventário, arrolamentos e sobrepartilha (73%)</div></div><div><div class="n">631</div><div class="l">em petição, conclusão ou decurso (51%)</div></div><div><div class="n">225</div><div class="l">parados há mais de 120 dias, a menor da comarca (147 até 07/10)</div></div></div>
+        <div class="two">
+          <div class="panel"><h3>Classes dominantes</h3><div class="scroll" style="margin-top:14px"><table><thead><tr><th>Classe</th><th class="n">Pendentes</th><th class="n">Até 2019</th><th class="n">2025–26</th></tr></thead><tbody data-t="u3"></tbody></table></div>
+            <p class="note">Assunto "Inventário e Partilha" em 966 registros. Último movimento: petição 257, conclusão 254, documento 217, decurso 120. Só 33 pendentes parados há mais de 1 ano.</p></div>
+          <div class="side">
+            <div class="g1"><div class="k">Gargalo nº 1</div><h3>Inventário antigo parado por inércia</h3><p>São 315 inventários numerados até 2019, parados à espera de inventariante e herdeiros (avaliação, ITCMD, partilha não formalizada), com fila de conclusão proporcionalmente alta para o tamanho da unidade.</p></div>
+            <div class="box"><div class="k">Ganho rápido da 3ª Cível</div><ul class="ulist">
+              <li><b>146 arrolamentos sumários e 77 alvarás</b>: rito simples e represado; pauta temática zera a fila.<em>Arts. 659 a 663, CPC · Lei 6.858/80</em></li>
+              <li><b>254 conclusos</b>: minuta, começando pelas sucessões simples.</li>
+              <li><b>315 inventários até 2019</b>: intimação do inventariante para dar andamento e pauta de conciliação de partilha.</li>
+              <li><b>82 procedimentos de infância</b> públicos: prioridade por vulnerabilidade, não por estatística.</li></ul>
+              <p class="ulink"><a href="#planilha" data-fu="3ª Vara Cível (Família, Sucessões e Infância e Juventude)">Ver os pendentes da 3ª Cível na planilha →</a></p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="upanel" id="uc" role="tabpanel" aria-labelledby="t-uc" hidden>
+        <p class="warn"><b>Subcontagem por sigilo.</b><span>Violência doméstica e medidas protetivas estão sub-representadas na base pública. Réu preso não é visível no DataJud.</span></p>
+        <div class="ukpi"><div><div class="n g">2.091</div><div class="l">pendentes únicos, 7,7% da comarca</div></div><div><div class="n">537</div><div class="l">ações penais até 2019: ordinário, drogas e Júri</div></div><div><div class="n">1.143</div><div class="l">parados há mais de 120 dias, 55% (713 até 07/10)</div></div><div><div class="n">96</div><div class="l">processos do Júri, 64 deles até 2019</div></div></div>
+        <div class="two">
+          <div class="panel"><h3>Classes dominantes</h3><div class="scroll" style="margin-top:14px"><table><thead><tr><th>Classe</th><th class="n">Pendentes</th><th class="n">Até 2019</th><th class="n">2025–26</th></tr></thead><tbody data-t="uc"></tbody></table></div>
+            <p class="note">Assuntos: trânsito 338, tráfico e uso de drogas 189 e 57, furto 148 e furto qualificado 96, ameaça 135, armas 119, roubo 83 e roubo majorado 60, homicídio qualificado 78, receptação 69, lesão leve 55.</p></div>
+          <div class="side">
+            <div class="g1"><div class="k">Gargalo nº 1</div><h3>Ação penal antiga com risco prescricional</h3><p>Dois estoques convivem: o novo, de termo circunstanciado (489 de 2025 e 2026), resolvível por acordo; e o antigo, de ação penal ordinária (377 até 2019), Lei de Drogas (96) e Júri (64), sem calendário visível no dado público. Último movimento: petição 342, conclusão 265, documento 225, mero expediente 195.</p></div>
+            <div class="box"><div class="k">Ganho rápido da Criminal</div><ul class="ulist">
+              <li><b>265 conclusos</b>: minuta, muitos de termo circunstanciado.</li>
+              <li><b>489 termos circunstanciados recentes</b>: pauta mensal de transação, composição e ANPP com MP e Defensoria.<em>Art. 76, Lei 9.099/95 · art. 28-A, CPP</em></li>
+              <li><b>537 ações penais até 2019</b>: cálculo prescricional individual, com vista ao MP; prescrição virtual é vedada.<em>Arts. 107, IV, 109, 115 e 117, CP · Súm. 438/STJ</em></li>
+              <li><b>96 processos do Júri</b>: saneamento da pronúncia e calendário de sessões.</li></ul>
+              <p class="ulink"><a href="#planilha" data-fu="Vara Criminal">Ver os pendentes da Criminal na planilha →</a></p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="upanel" id="uj" role="tabpanel" aria-labelledby="t-uj" hidden>
+        <p class="warn"><b>Juizado da Fazenda Pública.</b><span>A unidade nominal "Juizado Especial da Fazenda Pública" tem 1.216 registros históricos e só 4 pendentes: a matéria de Fazenda tramita hoje dentro do JEC (614 procedimentos de JEFP e 161 cumprimentos contra a Fazenda, 775 pendentes, 32% do juizado).</span></p>
+        <div class="ukpi"><div><div class="n g">2.452</div><div class="l">pendentes únicos, 9,0% da comarca (+4 do JEFP nominal)</div></div><div><div class="n">1.031</div><div class="l">em fase executiva: cumprimento e execução (42%)</div></div><div><div class="n">1.618</div><div class="l">numerados em 2025 e 2026: estoque novo</div></div><div><div class="n">806</div><div class="l">parados há mais de 120 dias (595 até 07/10)</div></div></div>
+        <div class="two">
+          <div class="panel"><h3>Classes dominantes</h3><div class="scroll" style="margin-top:14px"><table><thead><tr><th>Classe</th><th class="n">Pendentes</th><th class="n">Até 2019</th><th class="n">2025–26</th></tr></thead><tbody data-t="uj"></tbody></table></div>
+            <p class="note">Assuntos: dano moral 436, dano material 293, duplicata 261, rescisão 102, títulos de crédito 98, piso salarial 82, prestação de serviços 71, bancários 62, sistema remuneratório 61, acidente de trânsito 59.</p></div>
+          <div class="side">
+            <div class="g1"><div class="k">Gargalo nº 1</div><h3>O juizado julga, mas o credor não recebe</h3><p>Cumprimento e execução somam 42% do estoque. O problema não é idade (só 84 até 2019), é vazão: processo novo que envelhece rápido em petição (451), publicação (408), documento (308), decurso (204) e conclusão (198).</p></div>
+            <div class="box"><div class="k">Ganho rápido do JEC</div><ul class="ulist">
+              <li><b>1.031 em fase executiva</b>: penhora on-line, intimação para pagamento e extinção por satisfação onde já houve pagamento.<em>Arts. 523, 924, II, e 925, CPC</em></li>
+              <li><b>Execução sem bem</b>: extinção própria do juizado.<em>Art. 53, § 4º, Lei 9.099/95</em></li>
+              <li><b>Parcelas de servidor contra a Fazenda</b> (piso, remuneração): prescrição quinquenal como prejudicial parcial típica.<em>Decreto 20.910/32</em></li>
+              <li><b>198 conclusos</b>: teses-modelo de dano moral de consumo e de Fazenda.</li></ul>
+              <p class="ulink"><a href="#planilha" data-fu="Juizado Especial Cível">Ver os pendentes do JEC na planilha →</a></p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GANHO RÁPIDO -->
+  <section class="block writing" id="ganho">
+    <div class="wrap">
+      <div class="head">
+        <div><div class="kicker">Onde está o ganho rápido</div><h2>Em ordem de retorno <span class="it">por esforço.</span></h2></div>
+        <p>Visão da comarca inteira. Cada frente traz o volume estimado e o fundamento resumido, com a decisão sempre nas mãos do magistrado.</p>
+      </div>
+      <p class="warn"><b>Triagem a confirmar nos autos.</b><span>Prescrição e extinção são hipóteses de trabalho, nunca conclusão sobre processo concreto: marco interruptivo, citação válida, suspensão, parcelamento e pagamento só se confirmam no eproc.</span></p>
+      <div class="cols">
+        <div class="minuta rv">
+          <div class="k">Sem audiência</div>
+          <h3>Resolve no gabinete</h3>
+          <p class="sub">Sem prova nova e sem depender da parte.</p>
+          <div class="steps">
+            <div><p><b>1.784 conclusos</b><span>Minuta de decisão ou sentença: 1ª Cível 958, Criminal 265, 3ª Cível 254.</span></p></div>
+            <div><p><b>1.799 decursos de prazo</b><span>Certidão e ato ordinatório, intimação ou extinção, conforme o caso.</span></p></div>
+            <div><p><b>629 cancelamentos de distribuição</b><span>Nas cíveis: conferir e baixar definitivamente o que já foi cancelado.</span></p></div>
+            <div><p><b>146 arrolamentos sumários e 77 alvarás</b><span>Rito simples represado na 3ª Vara; pauta temática zera a fila.</span></p></div>
+            <div><p><b>Cerca de 1.203 remessas</b><span>Conferir retorno de recurso ou do MP, trânsito e baixa: o que voltou julgado não pode seguir pendente.</span></p></div>
+          </div>
+        </div>
+        <div class="minuta rv">
+          <div class="k">Após intimação</div>
+          <h3>Extinção provável</h3>
+          <p class="sub">Depende de ciência ou manifestação da parte.</p>
+          <div class="steps">
+            <div><p><b>315 inventários até 2019</b><span>Intimação do inventariante, conciliação de partilha e, persistindo a inércia, as consequências processuais cabíveis.</span></p></div>
+            <div><p><b>Execuções e cumprimentos sem bem</b><span>Cíveis: 1.714 execuções de título e 1.658 cumprimentos; JEC: 1.031 na fase executiva. Intimação sob pena de extinção; satisfação onde já houve pagamento.</span><em>Arts. 485, III, 924, II, e 925, CPC</em></p></div>
+            <div><p><b>587 termos circunstanciados</b><span>Transação penal, composição civil e ANPP quando cabível, em pauta mensal com MP e Defensoria.</span><em>Art. 76, Lei 9.099/95 · art. 28-A, CPP</em></p></div>
+          </div>
+        </div>
+        <div class="minuta rv">
+          <div class="k">Com prioridade</div>
+          <h3>Prescrição a examinar</h3>
+          <p class="sub">Marcos interruptivos conferidos um a um.</p>
+          <div class="steps">
+            <div><p><b>6.456 execuções fiscais até 2019</b><span>Nas duas cíveis, 3.343 até 2015. Intimar a Fazenda a indicar bem ou causa de suspensão; primeiro lote: arquivados provisoriamente e suspensos, por data.</span><em>Art. 40, LEF · Tema 566/STJ · Res. CNJ 547/2024 e 689/2026</em></p></div>
+            <div><p><b>Execução cível antiga</b><span>Título extrajudicial até 2019: 602; cumprimento até 2019: 351. Intimação prévia do exequente.</span><em>Art. 921, §§ 1º a 5º, CPC</em></p></div>
+            <div><p><b>537 ações penais até 2019</b><span>Pretensão punitiva por tipo penal, com vista ao MP. Inquéritos antigos (27 até 2019, 90 de 2020 a 2022) idem.</span><em>Arts. 107, IV, 109, 115 e 117, CP · Súm. 438/STJ</em></p></div>
+            <div><p><b>Parcelas de Fazenda no JEC</b><span>Piso salarial e sistema remuneratório: prescrição quinquenal parcial.</span><em>Decreto 20.910/32</em></p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANO -->
+  <section class="block" id="plano">
+    <div class="wrap">
+      <div class="head">
+        <div><div class="kicker">Plano de trabalho</div><h2>Os primeiros <span class="it">90 dias.</span></h2></div>
+        <p>Destrancar o que está parado, atacar os lotes e deixar sistema, não só esforço. Serve a qualquer unidade: a ênfase muda conforme o gabinete, o método é o mesmo.</p>
+      </div>
+      <div class="career">
+        <div class="tl">
+          <article class="rv"><div class="w">Primeiros 30 dias</div><h3>Conhecer e destrancar</h3><ul>
+            <li>Inventário interno no eproc cruzado com a triagem desta página, separando estoque real de resíduo de migração de sistema.</li>
+            <li>Rotina diária de conclusão: nada concluso há mais de 30 dias sem minuta ou despacho saneador; fila de petição triada por tese e por idade.</li>
+            <li>Mutirão de decurso de prazo e certidões; conferência de remessas e de cancelamentos de distribuição sem baixa.</li>
+            <li>Pautas temáticas conforme a unidade: execução fiscal com a Procuradoria do Município; TC com MP e Defensoria; partilha e alvará; consumo, bancário e Fazenda no juizado.</li></ul></article>
+          <article class="rv"><div class="w">60 dias</div><h3>Atacar os lotes</h3><ul>
+            <li>Execução fiscal antiga: auditoria dos suspensos e arquivados provisoriamente por data, intimação das Fazendas e minutas de prescrição intercorrente em bloco, com contraditório.</li>
+            <li>Repetitivo de conhecimento: teses-modelo de revisional bancário, busca e apreensão, dano moral de consumo e servidor no juizado, revisadas pelo magistrado.</li>
+            <li>Criminal antigo: cálculo prescricional individual das ações penais até 2019 e saneamento do Júri para calendário de sessões.</li>
+            <li>Sucessões: inventários antigos intimados, pauta de partilha amigável e mutirão de arrolamento e alvará.</li></ul></article>
+          <article class="rv"><div class="w">90 dias</div><h3>Deixar sistema</h3><ul>
+            <li>Painel semanal da unidade: pendentes, parados há mais de 120 dias, conclusos por idade, audiências e baixas, alinhado às Metas 1, 2 e 5 do CNJ.</li>
+            <li>Banco de minutas por tese no modelo e no entendimento do magistrado, com fundamentação completa (art. 489, § 1º, do CPC); tecnologia, inclusive IA, com sigilo e revisão humana (Res. CNJ 615/2025).</li>
+            <li>Controle de prazos prescricionais e de prioridades legais: idoso, infância, violência doméstica, réu preso.</li></ul></article>
+        </div>
+        <div class="side">
+          <div class="box goal rv"><div class="k">Meta declarada</div><h3>Metade dos parados a menos no trimestre</h3><p>Reduzir pela metade os parados há mais de 120 dias da unidade e zerar a conclusão com mais de 60 dias, a calibrar com o magistrado, sem sacrificar contraditório nem qualidade da sentença.</p></div>
+          <div class="box rv"><div class="k">Ênfase por unidade</div><div class="areas"><span>1ª e 2ª Cível: execução fiscal e fila interna</span><span>3ª Cível: sucessões e alvará</span><span>Criminal: prescrição e Júri</span><span>JEC: fase executiva</span></div></div>
+          <div class="box rv"><div class="k">Não é fácil, mas é urgente</div><ul><li>Júri: 96 pendentes, 64 até 2019. Homicídio parado é o item mais sensível perante Corregedoria, MP e sociedade.</li><li>Infância e família sigilosa: prioridade por vulnerabilidade; o número público é piso.</li><li>Busca e apreensão em alienação fiduciária: 615 nas cíveis, maioria recente, com liminar e consolidação de posse em relógio próprio.</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANILHA -->
+  <section class="block writing" id="planilha">
+    <div class="wrap">
+      <div class="head">
+        <div><div class="kicker">Planilha de triagem</div><h2>Os 27.010 pendentes, <span class="it">um a um.</span></h2></div>
+        <p>Filtre pela sua unidade, busque um número, escolha um lote e ordene pelo tempo parado. A planilha carrega inteira e mostra 50 linhas por página.</p>
+      </div>
+      <p class="warn"><b>Dados públicos estimados.</b><span>Extraídos do DataJud/CNJ, sem nomes de partes. Dias contados até 14/12/2026 sobre base sincronizada até outubro: conferir no eproc. Não é a lista oficial de pendentes.</span></p>
+      <p class="printonly note">A planilha completa e pesquisável está na versão on-line: yarceygomes.github.io/santana-do-livramento.html</p>
+      <div class="sheet">
+        <div class="ctrl c7" role="search">
+          <label class="q">Número do processo<input id="fq" type="search" inputmode="numeric" placeholder="Ex.: 0057321 ou 2007" autocomplete="off"></label>
+          <label>Unidade<select id="fu"><option value="">Todas</option></select></label>
+          <label>Classe<select id="fc"><option value="">Todas</option></select></label>
+          <label>Ano<select id="fy"><option value="">Todos</option></select></label>
+          <label>Tempo parado<select id="ft"><option value="">Qualquer</option></select></label>
+          <label>Triagem<select id="ff"><option value="">Todas</option></select></label>
+          <label>Ordenar<select id="fo">
+            <option value="dd">Mais dias parado</option>
+            <option value="da">Menos dias parado</option>
+            <option value="ya">Mais antigo</option>
+            <option value="n">Número</option>
+          </select></label>
+        </div>
+        <div class="sbar">
+          <p class="count" id="cnt" aria-live="polite">Carregando a planilha…</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button class="btn" type="button" id="clr">Limpar filtros</button>
+            <a class="btn primary" href="dados/triagem-santana-do-livramento.csv" download>Baixar o CSV</a>
+          </div>
+        </div>
+        <div class="scroll">
+          <table class="stack" id="tb">
+            <thead><tr><th>Processo</th><th>Classe e assuntos</th><th>Unidade</th><th>Ano</th><th>Último movimento</th><th class="n">Dias parado</th><th>Triagem</th></tr></thead>
+            <tbody id="rows"><tr><td colspan="7">Carregando…</td></tr></tbody>
+          </table>
+        </div>
+        <div class="pg" id="pg"></div>
+      </div>
+      <p class="note">A planilha conta 27.010 números únicos na comarca; os números que aparecem em mais de uma unidade entram uma só vez. Por isso o Juizado Especial Cível tem aqui 2.346 linhas, contra 2.452 na contagem por unidade. Pelo mesmo motivo, o filtro de mais de 120 dias mostra 8.551 números, contra 8.633 registros no diagnóstico. As sinalizações de triagem são automáticas e o filtro de tempo parado usa os dias contados até 14/12/2026.</p>
+    </div>
+  </section>
+
+  <!-- MÉTODO -->
+  <section class="block" id="metodo">
+    <div class="wrap">
+      <div class="head">
+        <div><div class="kicker">Metodologia e limites</div><h2>Rigor é dizer o que <span class="it">o dado não mostra.</span></h2></div>
+        <p>É isso que permite usar o estudo com segurança no primeiro dia: saber o que cada número mede e onde ele precisa ser confirmado.</p>
+      </div>
+      <div class="princ p3">
+        <div class="rv"><h3>Comarca inteira, por escolha</h3><p>O anúncio (currículo até 15/12/2026, trabalho presencial, experiência em gabinete) não especifica a vara. Em vez de presumir, o estudo cobre as cinco unidades.</p></div>
+        <div class="rv"><h3>Variantes agrupadas</h3><p>As grafias de cada unidade no sistema legado e no eproc foram somadas, por exemplo "1ª Vara Cível da Comarca de Santana do Livramento" (19.033) e "1ª Vara Cível - Santana do Livramento" (2.145). Variantes menores ficaram de fora.</p></div>
+        <div class="rv"><h3>"Pendente" é estimativa</h3><p>Registro sem arquivamento definitivo (246) nem baixa (22). Dos 27.212 registros assim, deduplicados por número, ficam 27.010 processos únicos.</p></div>
+        <div class="rv"><h3>Base defasada</h3><p>O movimento mais recente de cada unidade é de 6 a 13/10/2026. Quem foi movimentado depois aparece mais parado do que está; por isso os números também são dados até 07/10.</p></div>
+        <div class="rv"><h3>Sigilo e migração</h3><p>Família, infância e parte do criminal são piso. A maior parte do estoque consta como Projudi, com fração já no eproc e resíduo Themis: parte do pendente pode ser processo resolvido sem baixa refletida.</p></div>
+        <div class="rv"><h3>Hipótese, não conclusão</h3><p>Prescrição e extinção são hipóteses de triagem. Os arquivamentos anuais são aproximação. Não é documento oficial do TJRS nem substitui eproc, Corregedoria ou o Painel do CNJ.</p></div>
+      </div>
+      <div class="box rv" style="margin-top:40px">
+        <div class="k">Fontes consultadas em 14/12/2026</div>
+        <ul class="src">
+          <li><a href="https://datajud-wiki.cnj.jus.br/api-publica/acesso/" target="_blank" rel="noopener">API pública do DataJud (CNJ)</a>: índice TJRS, órgãos julgadores da Comarca de Santana do Livramento; coleta completa dos 27.212 registros pendentes e agregações de fluxo.</li>
+          <li><a href="https://www.cnj.jus.br/cnj-amplia-medidas-para-acelerar-execucoes-fiscais-com-foco-em-processos-antigos/" target="_blank" rel="noopener">CNJ: medidas para execuções fiscais antigas</a> (Resoluções 547/2024 e 689/2026).</li>
+          <li>Anúncio da vaga de assessoria de juiz da Comarca de Santana do Livramento, sem especificação da vara: origem e limite deste estudo.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contact" id="contato">
+    <div class="wrap">
+      <div class="kicker">Contato</div>
+      <h2>Diagnosticar com número, <span class="it">entregar com rotina.</span></h2>
+      <p class="lede">Este estudo foi feito antes da posse, só com fonte pública e sem presumir a vara. Com acesso ao eproc, o primeiro passo é confirmá-lo processo a processo na unidade que me receber. Disponível para entrevista ou prova prática, com mudança imediata para Santana do Livramento.</p>
+      <div class="cards">
+        <div class="cc"><span class="k">E-mail</span><span class="v" id="mail">yarcey.j@gmail.com</span><button class="copy" type="button" data-copy="mail">Copiar e-mail</button></div>
+        <div class="cc"><span class="k">Telefone · WhatsApp</span><span class="v" id="tel">(93) 99104-7275</span><button class="copy" type="button" data-copy="tel">Copiar telefone</button></div>
+        <div class="cc"><span class="k">Balancete completo</span><span class="v">Estudo em PDF</span><a class="dl go" href="media/balancete-santana-do-livramento.pdf" target="_blank" rel="noopener">Baixar o balancete</a></div>
+        <div class="cc"><span class="k">Esta página</span><span class="v">Versão para imprimir</span><button class="dl" type="button" id="pr">Imprimir ou salvar PDF</button></div>
+      </div>
+      <p class="lede" style="margin-top:28px"><a href="index.html" style="color:var(--gold-l)">Currículo completo em yarceygomes.github.io →</a></p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">Yarcey João Pimentel Gomes · OAB/PA 40.438 · Dossiê com dados públicos do CNJ, corte em 14/12/2026; não é documento oficial do TJRS · <a href="index.html">Currículo</a></div></footer>
+
+<script>
+
+/* motor comum: contadores, cópia, impressão e planilha de triagem paginada */
+var $=function(id){return document.getElementById(id)};
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var fmt=function(n){return n.toLocaleString('pt-BR')};
+var pct=function(a,b,d){return (a/b*100).toFixed(d==null?1:d).replace('.',',')+'%'};
+var cap=function(s){s=String(s||'').trim();return s?s.charAt(0).toUpperCase()+s.slice(1):s};
+function hbars(id,rows,opt){opt=opt||{};var tot=opt.total||rows.reduce(function(a,b){return a+b[1]},0),mx=Math.max.apply(null,rows.map(function(r){return r[1]}));
+  $(id).innerHTML=rows.map(function(a){return '<div class="r"><span>'+a[0]+'</span><span class="t"><i style="width:'+(a[1]/mx*(opt.w||70)).toFixed(1)+'%"></i><b>'+fmt(a[1])+'</b>'+(opt.nopct?'':'<small>'+pct(a[1],tot)+'</small>')+'</span></div>'}).join('')}
+function vbars(id,lid,rows){var mx=Math.max.apply(null,rows.map(function(r){return r[1]}));
+  $(id).innerHTML=rows.map(function(r){return '<div class="'+(r[2]||'')+'"><b>'+(r[3]||fmt(r[1]))+'</b><i style="height:'+(r[1]/mx*84).toFixed(1)+'%"></i></div>'}).join('');
+  $(lid).innerHTML=rows.map(function(r){return '<span>'+r[0]+'</span>'}).join('')}
+function counters(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var els=[].slice.call(document.querySelectorAll('.num .n[data-to]')),t0=performance.now(),D=1400;
+  var show=function(el,k){var to=+el.dataset.to,dec=+(el.dataset.dec||0);el.textContent=(el.dataset.pre||'')+(to*k).toLocaleString('pt-BR',{minimumFractionDigits:dec,maximumFractionDigits:dec})+(el.dataset.suf||'')};
+  var step=function(now){var k=Math.min(1,(now-t0)/D),e=1-Math.pow(1-k,3);els.forEach(function(el){show(el,e)});if(k<1)requestAnimationFrame(step)};
+  requestAnimationFrame(step)}
+function chrome(){
+  document.querySelectorAll('.copy').forEach(function(btn){btn.addEventListener('click',function(){
+    var el=$(btn.dataset.copy),orig=btn.textContent;
+    function sel(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='Selecionado: Ctrl+C'}
+    try{navigator.clipboard.writeText(el.textContent).then(function(){btn.textContent='Copiado'},sel)}catch(e){sel()}
+    setTimeout(function(){btn.textContent=orig},2200)})});
+  $('pr').addEventListener('click',function(){window.print()});
+  /* revelação discreta ao rolar */
+  if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.rv').forEach(function(el){io.observe(el)})}
+  else document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')});
+}
+function parseCSV(t){var out=[],row=[],f='',q=false;for(var i=0;i<t.length;i++){var c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}else if(c==='"')q=true;else if(c===','){row.push(f);f=''}else if(c==='\n'||c==='\r'){if(c==='\r'&&t[i+1]==='\n')i++;row.push(f);f='';if(row.length>1||row[0]!=='')out.push(row);row=[]}else f+=c}if(f!==''||row.length){row.push(f);out.push(row)}return out}
+var ASS={'Leve':'Lesão corporal leve','Grave':'Lesão corporal grave','Gravíssima':'Lesão corporal gravíssima','Seguida de Morte':'Lesão corporal seguida de morte'};
+function fixAss(s){var seen={},out=[];String(s||'').replace(/&quot;?/g,'"').split(';').forEach(function(x){x=x.trim();x=ASS[x]||x;if(x&&!seen[x]){seen[x]=1;out.push(x)}});return out.join('; ')}
+var TEMPO=[['90','Mais de 90 dias'],['120','Mais de 120 dias'],['180','Mais de 180 dias'],['365','Mais de 1 ano'],['730','Mais de 2 anos']];
+function Sheet(cfg){
+  var data=[],view=[],page=0,PS=50,S=cfg.selects;
+  var lab=function(f){return cfg.flags[f]||f};
+  function fill(id,vals,fn){var s=$(id);vals.forEach(function(v){var o=document.createElement('option');o.value=v;o.textContent=fn?fn(v):v;s.appendChild(o)})}
+  function dd(r){return r.dias<0?-1:r.dias}
+  function apply(){
+    var q=$('fq').value.replace(/\D/g,''),t=+($('ft').value||0),f=$('ff').value,o=$('fo').value;
+    var sv=S.map(function(s){return $(s.id).value});
+    view=data.filter(function(r){if(q&&r.nd.indexOf(q)<0)return false;for(var i=0;i<S.length;i++)if(sv[i]&&r[S[i].key]!==sv[i])return false;if(t&&!(r.dias>t))return false;if(f&&r.fl.indexOf(f)<0)return false;return true});
+    if(o==='dd')view.sort(function(x,z){return dd(z)-dd(x)});
+    else if(o==='da')view.sort(function(x,z){return (x.dias<0?1e9:x.dias)-(z.dias<0?1e9:z.dias)});
+    else if(o==='ya')view.sort(function(x,z){return x.ano.localeCompare(z.ano)||dd(z)-dd(x)});
+    else view.sort(function(x,z){return x.numero.localeCompare(z.numero)});
+    page=0;render();
+  }
+  function render(){
+    var n=view.length,pages=Math.max(1,Math.ceil(n/PS));if(page>=pages)page=pages-1;
+    $('cnt').innerHTML=n===data.length?'<b>'+fmt(n)+'</b> processos na planilha':'<b>'+fmt(n)+'</b> de '+fmt(data.length)+' processos com estes filtros';
+    var sl=view.slice(page*PS,page*PS+PS);
+    $('rows').innerHTML=sl.length?sl.map(function(r){
+      return '<tr><td class="num">'+esc(r.numero)+'</td><td>'+esc(r.classe)+(r.assuntos?'<small>'+esc(r.assuntos)+'</small>':'')+'</td><td>'+esc(cfg.third(r))+'</td><td>'+esc(r.ano)+'</td><td>'+esc(cap(r.ult)||'sem registro')+(r.data?'<small>'+esc(r.data.split('-').reverse().join('/'))+'</small>':'')+'</td><td class="d">'+(r.dias<0?'':fmt(r.dias))+'</td><td>'+r.fl.map(function(x){return '<span class="chip'+(cfg.hot[x]?' h':'')+'">'+esc(lab(x))+'</span>'}).join('')+'</td></tr>'
+    }).join(''):'<tr><td colspan="7">Nenhum processo com estes filtros.</td></tr>';
+    $('pg').innerHTML=pages>1?'<button type="button" id="pp"'+(page===0?' disabled':'')+'>← Anterior</button><span>Página '+fmt(page+1)+' de '+fmt(pages)+'</span><button type="button" id="pn"'+(page>=pages-1?' disabled':'')+'>Próxima →</button>':'';
+  }
+  $('pg').addEventListener('click',function(e){var b=e.target.closest('button');if(!b||b.disabled)return;page+=b.id==='pn'?1:-1;render();$('tb').scrollIntoView({block:'start'})});
+  S.map(function(s){return s.id}).concat(['ft','ff','fo']).forEach(function(id){$(id).addEventListener('change',apply)});
+  var tq;$('fq').addEventListener('input',function(){clearTimeout(tq);tq=setTimeout(apply,150)});
+  $('clr').addEventListener('click',function(){$('fq').value='';S.map(function(s){return s.id}).concat(['ft','ff']).forEach(function(id){$(id).value=''});$('fo').value='dd';apply()});
+  fill('ft',TEMPO.map(function(t){return t[0]}),function(v){for(var i=0;i<TEMPO.length;i++)if(TEMPO[i][0]===v)return TEMPO[i][1]});
+  fetch(cfg.csv).then(function(res){if(!res.ok)throw new Error(res.status);return res.text()}).then(function(raw){
+    if(raw.charCodeAt(0)===0xFEFF)raw=raw.slice(1);
+    var rows=parseCSV(raw),h=rows.shift(),ix=function(k){return h.indexOf(k)},C=cfg.cols,I={};
+    for(var k in C)I[k]=ix(C[k]);
+    data=rows.map(function(r){var n=r[I.numero]||'',o={numero:n,nd:n.replace(/\D/g,''),classe:(r[I.classe]||'').trim(),assuntos:fixAss(r[I.assuntos]),ano:r[I.ano]||'',ult:(r[I.ult]||'').trim(),data:r[I.data]||'',dias:(r[I.dias]===''||r[I.dias]==null)?-1:+r[I.dias],fl:(r[I.fl]||'').split(';').map(function(x){return x.trim()}).filter(Boolean)};
+      S.forEach(function(s){if(!(s.key in o))o[s.key]=(r[I[s.key]]||'').trim()});return o});
+    S.forEach(function(s){var m={};data.forEach(function(r){if(r[s.key])m[r[s.key]]=1});var ks=Object.keys(m).sort(s.sort||function(a,b){return a.localeCompare(b,'pt-BR')});fill(s.id,ks,s.label)});
+    var fc={};data.forEach(function(r){r.fl.forEach(function(f){fc[f]=(fc[f]||0)+1})});
+    fill('ff',Object.keys(fc).sort(function(a,b){return fc[b]-fc[a]}),function(f){return lab(f)+' ('+fmt(fc[f])+')'});
+    apply();if(cfg.ready)cfg.ready(apply);
+  }).catch(function(){
+    $('cnt').textContent='Não foi possível carregar a planilha.';
+    $('rows').innerHTML='<tr><td colspan="7">A planilha não carregou. Baixe o CSV pelo botão acima.</td></tr>';
+  });
+}
+
+(function(){
+  hbars('unidadesH',[['1ª Vara Cível',10977],['2ª Vara Cível',10354],['Juizado Especial Cível',2452],['Vara Criminal',2091],['3ª Vara Cível (Família)',1238],['JEFP nominal (residual)',4]],{total:27116});
+  var fl=[['2023',5739,6249],['2024',5817,13989],['2025',6312,9164],['2026',5030,8153,1]],mx=13989;
+  $('fluxo').innerHTML=fl.map(function(f){return '<div class="'+(f[3]?'pt':'')+'"><span><b>'+fmt(f[1])+'</b><i style="height:'+(f[1]/mx*84).toFixed(1)+'%"></i></span><span class="a"><b>'+fmt(f[2])+'</b><i style="height:'+(f[2]/mx*84).toFixed(1)+'%"></i></span></div>'}).join('');
+  var uc=[['1ª Vara Cível',21179,10977,'40,5%',2484,674],['2ª Vara Cível',22522,10354,'38,2%',3971,1552],['3ª Vara Cível (Família, Sucessões e Inf. e Juventude)',3228,1238,'4,6%',225,33],['Vara Criminal',14646,2091,'7,7%',1143,387],['Juizado Especial Cível (incl. Fazenda Pública)',11461,2452,'9,0%',806,277],['JEFP (unidade nominal residual)',1216,4,'0,0%',4,3],['<b>Comarca</b>',74252,27010,'100%',8633,2926]];
+  $('ucomp').innerHTML=uc.map(function(u){return '<tr><td>'+u[0]+'</td><td class="n">'+fmt(u[1])+'</td><td class="n"><b>'+fmt(u[2])+'</b></td><td class="n">'+u[3]+'</td><td class="n'+(u[2]>100&&u[4]/u[2]>.5?' hot':'')+'">'+fmt(u[4])+'</td><td class="n">'+fmt(u[5])+'</td></tr>'}).join('');
+  var st=[['Mais de 120 dias',8633],['Mais de 180 dias',5533],['Mais de 1 ano',2926]];
+  $('steps').innerHTML=st.map(function(s){return '<div><span>'+s[0]+'</span><span><i style="width:'+(s[1]/8633*70).toFixed(1)+'%"></i><b>'+fmt(s[1])+'</b></span></div>'}).join('');
+  var T={
+    u1:[['Execução Fiscal',5534,3520,111],['Procedimento Comum Cível',2383,280,1271],['Execução de Título Extrajudicial',845,281,165],['Cumprimento de sentença',703,136,339],['Busca e Apreensão em Alienação Fiduciária',323,3,239],['Usucapião',313,94,71],['Monitória',133,12,65],['Embargos à Execução',130,20,58]],
+    u2:[['Execução Fiscal',5017,2936,104],['Procedimento Comum Cível',1986,288,1069],['Cumprimento de sentença',955,215,533],['Execução de Título Extrajudicial',869,321,166],['Usucapião',326,112,73],['Busca e Apreensão em Alienação Fiduciária',292,6,221],['Monitória',130,21,67],['Embargos à Execução',109,14,56]],
+    u3:[['Inventário',546,315,101],['Arrolamento Comum',194,34,41],['Arrolamento Sumário',146,10,55],['Procedimento Comum Infância e Juventude',82,0,39],['Alvará Judicial (Lei 6.858/80)',77,2,50],['Procedimento Comum Cível',49,8,22],['Abertura, Registro e Cumprimento de Testamento',23,0,22]],
+    uc:[['Ação Penal, procedimento ordinário',677,377,126],['Termo Circunstanciado',587,7,489],['Inquérito Policial',194,27,66],['Lei Antitóxicos',183,96,37],['Ação Penal, procedimento sumaríssimo',121,21,37],['Ação Penal, procedimento sumário',101,54,18],['Ação Penal do Júri',96,64,15]],
+    uj:[['Procedimento do Juizado Especial Cível',743,3,621],['Procedimento do Juizado Especial da Fazenda Pública',614,39,315],['Cumprimento de sentença',570,20,400],['Execução de Título Extrajudicial',300,3,132],['Cumprimento de Sentença contra a Fazenda Pública',161,16,98]]};
+  document.querySelectorAll('tbody[data-t]').forEach(function(tb){tb.innerHTML=T[tb.dataset.t].map(function(c){return '<tr><td>'+c[0]+'</td><td class="n"><b>'+fmt(c[1])+'</b></td><td class="n'+(c[2]/c[1]>=.5?' hot':'')+'">'+fmt(c[2])+'</td><td class="n">'+fmt(c[3])+'</td></tr>'}).join('')});
+  /* abas */
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function sel(id,focus){tabs.forEach(function(t){var on=t.getAttribute('aria-controls')===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;$(t.getAttribute('aria-controls')).hidden=!on;if(on&&focus)t.focus()});try{history.replaceState(null,'','#'+id)}catch(e){}}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){sel(t.getAttribute('aria-controls'))});
+    t.addEventListener('keydown',function(e){var k=e.key,j=k==='ArrowRight'?i+1:k==='ArrowLeft'?i-1:k==='Home'?0:k==='End'?tabs.length-1:null;if(j==null)return;e.preventDefault();j=(j+tabs.length)%tabs.length;sel(tabs[j].getAttribute('aria-controls'),true)})});
+  document.querySelectorAll('.units a[data-u]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();sel(a.dataset.u);$('unidades').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})})});
+  var h=location.hash.slice(1);if(['u1','u2','u3','uc','uj'].indexOf(h)>=0){sel(h);setTimeout(function(){$('unidades').scrollIntoView()},50)}
+  counters();chrome();
+  var FL={'meta2-antigo-ate-2019':'Antigo (até 2019): Meta 2','execucao-antiga-prescricao-intercorrente-conferir':'Execução antiga: prescrição intercorrente','exec-fiscal-antiga-prescricao-intercorrente-conferir':'Execução fiscal antiga (Res. 547/689)','paralisado>90d':'Parado há mais de 90 dias','paralisado>120d':'Parado há mais de 120 dias','paralisado>180d':'Parado há mais de 180 dias','paralisado>365d':'Parado há mais de 1 ano','peticao-aguardando-analise':'Petição aguardando análise','decurso-de-prazo':'Decurso de prazo','suspenso-ultimo-movimento':'Suspenso (último movimento)','concluso':'Concluso','criminal-antigo-prescricao-conferir':'Criminal antigo: prescrição a conferir'};
+  var HOT={'concluso':1,'exec-fiscal-antiga-prescricao-intercorrente-conferir':1,'criminal-antigo-prescricao-conferir':1,'paralisado>365d':1};
+  var ORD=['1ª Vara Cível','2ª Vara Cível','3ª Vara Cível (Família, Sucessões e Infância e Juventude)','Vara Criminal','Juizado Especial Cível','Juizado Especial da Fazenda Pública'];
+  var SHORT={'3ª Vara Cível (Família, Sucessões e Infância e Juventude)':'3ª Vara Cível (Família)','Juizado Especial da Fazenda Pública':'JEFP (residual)'};
+  Sheet({csv:'dados/triagem-santana-do-livramento.csv',
+    cols:{numero:'numero',classe:'classe',assuntos:'assuntos',ano:'ano',ult:'ultimo_movimento',data:'data_ultimo_movimento',dias:'dias_parado',fl:'flags',unidade:'unidade'},
+    selects:[{id:'fu',key:'unidade',sort:function(a,b){return ORD.indexOf(a)-ORD.indexOf(b)},label:function(u){return SHORT[u]||u}},{id:'fc',key:'classe'},{id:'fy',key:'ano'}],
+    flags:FL,hot:HOT,third:function(r){return SHORT[r.unidade]||r.unidade},
+    ready:function(apply){document.querySelectorAll('a[data-fu]').forEach(function(a){a.addEventListener('click',function(){$('fu').value=a.dataset.fu;apply()})})}});
+})();
+
+</script>
+</body>
+</html>
