@@ -10,9 +10,6 @@
 <meta property="og:description" content="Diagnóstico do acervo da vara com fontes públicas do CNJ e plano de trabalho para os primeiros 90 dias.">
 <meta property="og:image" content="https://yarceygomes.github.io/media/retrato.jpg">
 <meta property="og:type" content="article">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
 /* Mesmo sistema visual do currículo (index.html): papel claro, Bricolage + Instrument Serif, dourado discreto. */
 :root{
@@ -308,6 +305,95 @@ footer a{color:inherit}
   h2,h3{break-after:avoid}
   .skill:hover{transform:none}
 }
+
+
+
+
+/* ===== Tema "câmara escura" (dez. 2026) =====
+   Referência: folha de contato fotográfica em fundo escuro, composta em Helvetica.
+   Camada única aplicada sobre o layout de todas as páginas; o conteúdo não muda. */
+:root{
+  --bg:#151412;
+  --bg-2:#1c1a17;
+  --card:#211f1b;
+  --panel:#272420;
+  --line:#3b372f;
+  --fg:#ebe5d8;
+  --muted:#b6ae9f;
+  --dim:#8a8375;
+  --gold:#d9a84e;
+  --gold-l:#d9a84e;
+  --teal:#d8c08c;
+  --red:#e48a70;
+  --display:"Helvetica Neue", Helvetica, Arial, "Nimbus Sans", sans-serif;
+  --sans:"Helvetica Neue", Helvetica, Arial, "Nimbus Sans", sans-serif;
+  --serif:"Helvetica Neue", Helvetica, Arial, "Nimbus Sans", sans-serif;
+  --mono:"SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  color-scheme:dark;
+}
+body{counter-reset:fr;font-size:16.5px;line-height:1.6;letter-spacing:.003em}
+::selection{background:var(--gold);color:var(--bg)}
+
+/* grão de filme */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23g)'/%3E%3C/svg%3E")}
+
+/* títulos: Helvetica pesada, contraste de peso dentro da frase */
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.035em}
+h1{font-weight:700!important;letter-spacing:-.045em!important;line-height:.94!important}
+h2{line-height:.98}
+.it{font-family:var(--display)!important;font-style:italic!important;font-weight:300!important;color:inherit!important;letter-spacing:-.03em!important}
+.hero h1 .it{color:var(--muted)!important}
+
+/* rótulos de quadro, como na folha de contato */
+.kicker{counter-increment:fr;font:500 12.5px/1.3 var(--mono)!important;letter-spacing:.02em!important;text-transform:none!important;color:var(--muted)!important;gap:12px!important}
+.hero::before{display:none!important}
+.kicker::before{flex:none;white-space:nowrap;content:"FR " counter(fr,decimal-leading-zero)!important;width:auto!important;height:auto!important;background:none!important;color:var(--bg)!important;background-color:var(--gold)!important;padding:3px 6px 2px;font-weight:700;letter-spacing:.06em}
+
+/* topo com picote de filme */
+.top{background:color-mix(in srgb,var(--bg) 90%,transparent)!important;border-bottom:0!important}
+.top::after{content:"";display:block;height:12px;background-color:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  background-image:linear-gradient(90deg,var(--bg) 0 7px,transparent 7px);background-size:19px 5px;background-repeat:repeat-x;background-position:6px 50%}
+.brand i{border-radius:0!important;background:var(--gold)!important;color:var(--bg)!important;font-family:var(--mono);font-weight:700}
+.nav a.cta,.btn.primary,.plinks a.go,.tabs button[aria-selected="true"]{background:var(--fg)!important;color:var(--bg)!important;border-color:var(--fg)!important}
+
+/* cantos retos: cópias fotográficas, não cartões */
+.box,.panel,.skill,.proj,.minuta,.cc,.dcard,.rec,.g1,.btn,.nav a,.plinks a,.stack span,.flow span,.units a,.tabs button,.pg button,.frame,.portrait,.agent,.limit,.warn,.avail,.upanel,.ukpi,.ulink,.ctrl input,.ctrl select,input,select,button,.sheet,.scroll,.quote figure,.dcard .dg,.cc .dl,.copy{border-radius:0!important}
+
+/* blocos que eram navy sobre papel viram cópias em tom mais alto sobre a parede escura */
+.contact{background:var(--bg-2)!important;border-top:1px solid var(--line);color:var(--fg)!important}
+footer{background:var(--bg)!important;border-top:1px solid var(--line)!important;color:var(--dim)!important}
+footer a{color:var(--muted)}
+.dcard,.g1,.rec,.skill.dark,.box.goal{background:var(--panel)!important;border:1px solid var(--line)!important;box-shadow:none!important}
+.skill.dark,.box.goal{border-left:3px solid var(--gold)!important}
+.cc{background:var(--card)!important;border-color:var(--line)!important}
+.cc .dl.go,.dcard .dg{background:var(--gold)!important;color:var(--bg)!important;border-color:var(--gold)!important}
+.writing{background:var(--bg-2)!important}
+.box,.panel,.skill,.proj,.minuta{box-shadow:none!important}
+
+/* retrato e ilustrações em preto e branco, com margem de negativo */
+.portrait::before{display:none!important}
+.portrait .frame{box-shadow:none!important;outline:1px solid var(--line);outline-offset:12px}
+.portrait .frame img,.portrait .frame svg,.portrait img{filter:grayscale(1) contrast(1.12) brightness(.95)}
+.portrait figcaption{font-family:var(--mono)!important;font-size:11.5px!important;color:var(--dim)!important;margin-top:20px!important}
+
+/* números grandes em Helvetica tabular */
+.n,.big,.num .n,.fstats .n{font-family:var(--display)!important;font-weight:700!important;letter-spacing:-.04em!important;font-variant-numeric:tabular-nums}
+
+/* tabelas e planilha */
+table{font-variant-numeric:tabular-nums}
+th{font-family:var(--mono);font-weight:500;letter-spacing:.02em;color:var(--dim)}
+.chip,.badge{border-radius:0!important}
+main article,main aside,main figure,main div[class]:not(.dot){border-radius:0!important}
+
+@media print{
+  :root{--bg:#fff;--bg-2:#fff;--card:#fff;--panel:#fff;--line:#bbb;--fg:#16212b;--muted:#3d4650;--dim:#555;--gold:#7a4e0c;--teal:#1d4f6b;color-scheme:light}
+  body::after,.top::after{display:none}
+  .portrait .frame{outline:0}
+  .dcard,.g1,.rec,.skill.dark,.box.goal,.contact{background:#fff!important;color:#000!important}
+  .dcard *,.g1 *,.rec *,.skill.dark *,.box.goal *,.contact *{color:#000!important}
+}
+/* ===== fim do tema ===== */
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
